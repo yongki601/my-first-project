@@ -20,6 +20,6 @@ result = multiply(3, 4)  # 12
 result = divide(10, 2)   # 5.0
 ```
 
-## Requirments
+## Requirements
 
-Python 3.8 or higher is requried to run this project.
+Python 3.8 or higher is required to run this project.
